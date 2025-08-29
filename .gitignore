@@ -1,0 +1,36 @@
+# Node
+/back/node_modules/
+back/.env
+back/.env.local
+
+# Flutter (front)
+front/.dart_tool/
+front/build/
+front/.packages
+front/.flutter-plugins
+front/.flutter-plugins-deps
+front/.idea/
+front/ios/Pods/
+front/android/.gradle/
+front/.vscode/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Secrets
+*.key
+*.pem
+
+# Git LFS attrs (if you use LFS)
+.gitattributes
+
+
+# IDE files
+.vscode
+.idea
